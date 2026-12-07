@@ -1,26 +1,55 @@
 <!DOCTYPE html>
-<html>
-<head> 
-	<meta charset="UTF-8">
-	<title>Menu Dolci</title>
-	<link rel="stylesheet" href="style.css">
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Dolci – Pizzeria Bella Napoli</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <h1>Menu Dolci</h1>
+  <header class="site-header">
+    <a class="logo" href="index.html">Pizzeria</a>
+    <nav>
+      <a href="pizze.html">Pizze</a>
+      <a href="dolci.html">Dolci</a>
+      <a href="bevande.html">Bevande</a>
+    </nav>
+  </header>
 
-  <h2>Fritti e Pizze Dolci</h2>
-  <div class="dolce"><span>Angioletti alla Nutella</span><span>€6</span></div>
-  <div class="dolce"><span>Montanarina dolce</span><span>€5</span></div>
+  <main>
+    <section class="page-intro">
+      <h1>I nostri dolci</h1>
+    </section>
 
-  <h2>Pasticceria Napoletana</h2>
-  <div class="dolce"><span>Babà al rum</span><span>€5</span></div>
-  <div class="dolce"><span>Pastiera napoletana</span><span>€5</span></div>
-  <div class="dolce"><span>Torta Caprese</span><span>€5</span></div>
+    <section class="menu-section">
+      <h2>Fritti e pizze dolci</h2>
+      <ul class="menu-list">
+        <li class="menu-item"><div class="menu-item-head"><h3>Angioletti alla Nutella</h3><span class="price">6,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Montanarina dolce</h3><span class="price">5,00 €</span></div></li>
+      </ul>
+    </section>
 
-  <h2>Dolci al Cucchiaio</h2>
-  <div class="dolce"><span>Tiramisù della casa</span><span>€5</span></div>
-  <div class="dolce"><span>Cheesecake</span><span>€5</span></div>
-  <div class="dolce"><span>Tortino al cioccolato</span><span>€5,50</span></div>
+    <section class="menu-section">
+      <h2>Pasticceria napoletana</h2>
+      <ul class="menu-list">
+        <li class="menu-item"><div class="menu-item-head"><h3>Babà al rum</h3><span class="price">5,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Pastiera napoletana</h3><span class="price">5,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Torta Caprese</h3><span class="price">5,00 €</span></div></li>
+      </ul>
+    </section>
+
+    <section class="menu-section">
+      <h2>Dolci al cucchiaio</h2>
+      <ul class="menu-list">
+        <li class="menu-item"><div class="menu-item-head"><h3>Tiramisù della casa</h3><span class="price">5,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Cheesecake</h3><span class="price">5,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Tortino al cioccolato</h3><span class="price">5,50 €</span></div></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Via Rucci 12 · Tel. 340 6323195 · Aperti tutte le sere dalle 18:30</p>
+  </footer>
 </body>
 </html>
