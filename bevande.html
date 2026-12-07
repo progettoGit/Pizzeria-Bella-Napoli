@@ -2,27 +2,56 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <title>Menu Bevande</title>
+  <title>Bevande – Pizzeria Bella Napoli</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <h1>Menu Bevande</h1>
+  <header class="site-header">
+    <a class="logo" href="index.html">Pizzeria</a>
+    <nav>
+      <a href="pizze.html">Pizze</a>
+      <a href="dolci.html">Dolci</a>
+      <a href="bevande.html">Bevande</a>
+    </nav>
+  </header>
 
-  <h2>Vini</h2>
-  <div class="bevanda"><span>Prosecco </span><span>€6</span></div>
-  <div class="bevanda"><span>Chianti </span><span>€8</span></div>
-  <div class="bevanda"><span>Santero </span><span>€7</span></div>
+  <main>
+    <section class="page-intro">
+      <h1>Le nostre bevande</h1>
+    </section>
 
-  <h2>Birre</h2>
-  <div class="bevanda"><span>Alla spina </span><span>€5</span></div>
-  <div class="bevanda"><span>Artigianale </span><span>€7</span></div>
+    <section class="menu-section">
+      <h2>Vini</h2>
+      <ul class="menu-list">
+        <li class="menu-item"><div class="menu-item-head"><h3>Prosecco</h3><span class="price">6,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Chianti</h3><span class="price">8,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Vermentino</h3><span class="price">7,00 €</span></div></li>
+      </ul>
+    </section>
 
-  <h2>Analcolici</h2>
-  <div class="bevanda"><span>Acqua </span><span>€1,20</span></div>
-  <div class="bevanda"><span>Coca-Cola </span><span>€2</span></div>
-  <div class="bevanda"><span>Aranciata </span><span>€2</span></div>
-  <div class="bevanda"><span>Sprite </span><span>€2</span></div>
-  <div class="bevanda"><span>Caffè </span><span>€1,50</span></div>
+    <section class="menu-section">
+      <h2>Birre</h2>
+      <ul class="menu-list">
+        <li class="menu-item"><div class="menu-item-head"><h3>Alla spina</h3><span class="price">5,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Artigianale</h3><span class="price">7,00 €</span></div></li>
+      </ul>
+    </section>
+
+    <section class="menu-section">
+      <h2>Analcolici</h2>
+      <ul class="menu-list">
+        <li class="menu-item"><div class="menu-item-head"><h3>Acqua</h3><span class="price">1,20 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Coca-Cola</h3><span class="price">2,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Aranciata</h3><span class="price">2,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Sprite</h3><span class="price">2,00 €</span></div></li>
+        <li class="menu-item"><div class="menu-item-head"><h3>Caffè</h3><span class="price">1,50 €</span></div></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Via Rucci 12 · Tel. 340 6323195 · Aperti tutte le sere dalle 18:30</p>
+  </footer>
 </body>
 </html>
